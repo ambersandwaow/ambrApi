@@ -1,0 +1,15 @@
+{
+    "id": "ambrapi",
+    "name": "ambrApi",
+    "author": ["ambray"],
+    "description": "a simple api mod",
+    "prefix": "this will never matter waowaow",
+    "main_file": "main.lua",
+    "priority": -20,
+    "badge_colour": "115544",
+    "badge_text_colour": "DDDDDD",
+    "version": "1.0.0",
+    "dependencies": [
+        "Steamodded (>=1.0.0~BETA-1620a)"
+    ]
+}
